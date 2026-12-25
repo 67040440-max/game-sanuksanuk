@@ -1,0 +1,8 @@
+{
+  "name": "Remix ยุทธการกระดาน",
+  "description": "เกมวางกลยุทธ์ออกคำสั่งมินิเอเจอร์บนกระดาน 5×5 ดวลกับ AI ที่อ่านแผนและแก้ทางคุณได้ เล่นง่าย จบไว ทำงานในเบราว์เซอร์ทั้งหมด",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
